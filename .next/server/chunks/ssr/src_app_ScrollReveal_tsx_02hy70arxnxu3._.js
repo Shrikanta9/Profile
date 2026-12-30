@@ -1,0 +1,3 @@
+module.exports=[1324,a=>{"use strict";var b=a.i(72131);a.s(["default",0,function(){return(0,b.useEffect)(()=>{let a=document.querySelectorAll("[data-scroll-reveal]"),b=new IntersectionObserver(a=>{a.forEach(a=>{a.isIntersecting&&(a.target.classList.add("is-visible"),b.unobserve(a.target))})},{threshold:.12,rootMargin:"0px 0px -32px 0px"});return a.forEach(a=>b.observe(a)),document.documentElement.classList.add("scroll-reveal-ready"),()=>{b.disconnect(),document.documentElement.classList.remove("scroll-reveal-ready")}},[]),null}])}];
+
+//# sourceMappingURL=src_app_ScrollReveal_tsx_02hy70arxnxu3._.js.map

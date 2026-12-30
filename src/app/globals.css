@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #334155;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.page-shell {
+  background-color: #f8fafc;
+  background-image:
+    radial-gradient(ellipse at 12% 4%, rgb(14 165 233 / 8%), transparent 34rem),
+    radial-gradient(ellipse at 88% 40%, rgb(99 102 241 / 5%), transparent 38rem),
+    linear-gradient(rgb(100 116 139 / 4%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(100 116 139 / 4%) 1px, transparent 1px);
+  background-size: auto, auto, 44px 44px, 44px 44px;
+  background-attachment: fixed;
+}
+
+.card-lift {
+  transition:
+    opacity 650ms ease,
+    transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1),
+    border-color 220ms ease,
+    background-color 220ms ease,
+    box-shadow 220ms ease;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .card-lift[data-scroll-reveal].is-visible:hover {
+    border-color: rgb(14 165 233 / 35%);
+    background-color: rgb(255 255 255 / 96%);
+    box-shadow: 0 16px 36px rgb(15 23 42 / 10%);
+    transform: translateY(-5px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .scroll-reveal-ready [data-scroll-reveal]:not(.is-visible) {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+
+  [data-scroll-reveal]:not(.card-lift) {
+    transition: opacity 650ms ease, transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+
+  [data-scroll-reveal].is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  #skills [data-scroll-reveal]:nth-child(2) { transition-delay: 80ms; }
+  #skills [data-scroll-reveal]:nth-child(3) { transition-delay: 160ms; }
+  #experience [data-scroll-reveal]:nth-child(2) { transition-delay: 80ms; }
+  #experience [data-scroll-reveal]:nth-child(3) { transition-delay: 160ms; }
+  #experience [data-scroll-reveal]:nth-child(4) { transition-delay: 240ms; }
+  #projects [data-scroll-reveal]:nth-child(2) { transition-delay: 80ms; }
+  #projects [data-scroll-reveal]:nth-child(3) { transition-delay: 160ms; }
+  #projects [data-scroll-reveal]:nth-child(4) { transition-delay: 240ms; }
+}
