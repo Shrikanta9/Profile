@@ -9,9 +9,15 @@ import {
   FolderGit2,
   GraduationCap,
   CheckCircle2,
+  Bike,
+  BookOpen,
+  Sprout,
+  Brain,
 } from "lucide-react";
 
 export default function HomePage() {
+  const hobbyIcons = [Bike, BookOpen, Sprout, Brain];
+
   return (
     <div className="page-shell min-h-screen text-slate-700">
       <ScrollReveal />
@@ -25,6 +31,7 @@ export default function HomePage() {
             <a href="#skills" className="transition hover:text-slate-900">Skills</a>
             <a href="#experience" className="transition hover:text-slate-900">Experience</a>
             <a href="#projects" className="transition hover:text-slate-900">Projects</a>
+            <a href="#hobbies" className="transition hover:text-slate-900">Hobbies</a>
             <a href="#education" className="transition hover:text-slate-900">Education</a>
             <a href="#contact" className="transition hover:text-slate-900">Contact</a>
           </nav>
@@ -34,15 +41,12 @@ export default function HomePage() {
       <main className="mx-auto max-w-5xl space-y-16 px-6 py-12">
         {/* Hero */}
         <section data-scroll-reveal className="card-lift flex flex-col items-start gap-8 rounded-2xl border border-slate-200 bg-white/85 p-8 shadow-xl shadow-slate-900/5 md:flex-row md:items-center">
-          <div className="relative shrink-0">
+          <div className="profile-photo-frame relative shrink-0">
             <img
               src={PROFILE.photoPath}
               alt={`${PROFILE.name} profile placeholder`}
-              className="h-36 w-36 rounded-full border-2 border-sky-400/50 object-cover"
+              className="h-36 w-36 rounded-full border-[3px] border-white object-cover"
             />
-            <span className="mt-2 block text-center text-[11px] text-slate-500">
-              Replace with <code className="text-sky-700">public/images/photo.jpg</code>
-            </span>
           </div>
 
           <div className="space-y-4">
@@ -53,6 +57,14 @@ export default function HomePage() {
               {PROFILE.name}
             </h1>
             <p className="text-base font-medium text-sky-700">{PROFILE.headline}</p>
+            <div className="border-l-2 border-sky-400 pl-4">
+              <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+                Objective
+              </p>
+              <p className="mt-1 max-w-3xl text-sm leading-relaxed text-slate-700">
+                {PROFILE.objective}
+              </p>
+            </div>
             <p className="max-w-3xl text-sm leading-relaxed text-slate-600">
               {PROFILE.summary}
             </p>
@@ -216,6 +228,34 @@ export default function HomePage() {
                 </li>
               ))}
             </ul>
+          </div>
+        </section>
+
+        {/* Hobbies */}
+        <section id="hobbies" data-scroll-reveal className="space-y-6">
+          <div className="flex items-center gap-2.5">
+            <Sprout className="h-5 w-5 text-sky-600" />
+            <h2 className="text-2xl font-semibold text-slate-900">Hobbies & Interests</h2>
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {PROFILE.hobbies.map((hobby, index) => {
+              const HobbyIcon = hobbyIcons[index];
+              return (
+                <article
+                  key={hobby.title}
+                  data-scroll-reveal
+                  className="card-lift rounded-xl border border-slate-200 bg-white/85 p-5 text-center"
+                >
+                  <div className="mx-auto mb-3 flex h-11 w-11 items-center justify-center rounded-full border border-sky-200 bg-sky-50">
+                    <HobbyIcon className="h-5 w-5 text-sky-700" />
+                  </div>
+                  <h3 className="font-semibold text-slate-900">{hobby.title}</h3>
+                  <p className="mt-1 text-sm leading-relaxed text-slate-600">
+                    {hobby.description}
+                  </p>
+                </article>
+              );
+            })}
           </div>
         </section>
 

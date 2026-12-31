@@ -1,1 +1,19 @@
-{"timestamp":"00:00:01.261","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:15.246","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:01:07.719","source":"Server","level":"LOG","message":"○ Compiling / ..."}
+{"timestamp":"00:01:13.754","source":"Browser","level":"LOG","message":"[Vercel Web Analytics] Debug mode is enabled by default in development. No requests will be sent to the server."}
+{"timestamp":"00:01:13.754","source":"Browser","level":"LOG","message":"[Vercel Web Analytics] Running queued event pageview {\"path\":\"/\",\"route\":\"/\"}"}
+{"timestamp":"00:01:13.755","source":"Browser","level":"LOG","message":"[Vercel Web Analytics] Running queued event pageview {\"path\":\"/\",\"route\":\"/\"}"}
+{"timestamp":"00:01:13.755","source":"Browser","level":"LOG","message":"[Vercel Web Analytics] [view] http://localhost:3000/ {\"dp\":\"/\",\"o\":\"http://localhost:3000/\",\"sdkn\":\"@vercel/analytics/next\",\"sdkv\":\"2.0.1\",\"sv\":\"0.1.3\"} /_vercel/insights/view"}
+{"timestamp":"00:01:13.755","source":"Browser","level":"LOG","message":"[Vercel Web Analytics] [view] http://localhost:3000/ {\"dp\":\"/\",\"o\":\"http://localhost:3000/\",\"sdkn\":\"@vercel/analytics/next\",\"sdkv\":\"2.0.1\",\"sv\":\"0.1.3\"} /_vercel/insights/view"}
+{"timestamp":"00:02:22.704","source":"Server","level":"LOG","message":"✓ Compiled in 55ms"}
+{"timestamp":"00:03:01.243","source":"Server","level":"LOG","message":"✓ Compiled in 553ms"}
+{"timestamp":"00:05:49.271","source":"Server","level":"LOG","message":"✓ Compiled in 83ms"}
+{"timestamp":"00:05:55.389","source":"Server","level":"LOG","message":"✓ Compiled in 110ms"}
+{"timestamp":"00:06:32.276","source":"Browser","level":"LOG","message":"[Vercel Web Analytics] Debug mode is enabled by default in development. No requests will be sent to the server."}
+{"timestamp":"00:06:32.276","source":"Browser","level":"LOG","message":"[Vercel Web Analytics] Running queued event pageview {\"path\":\"/\",\"route\":\"/\"}"}
+{"timestamp":"00:06:32.276","source":"Browser","level":"LOG","message":"[Vercel Web Analytics] Running queued event pageview {\"path\":\"/\",\"route\":\"/\"}"}
+{"timestamp":"00:06:32.276","source":"Browser","level":"LOG","message":"[Vercel Web Analytics] [view] http://localhost:3000/ {\"dp\":\"/\",\"o\":\"http://localhost:3000/\",\"sdkn\":\"@vercel/analytics/next\",\"sdkv\":\"2.0.1\",\"sv\":\"0.1.3\"} /_vercel/insights/view"}
+{"timestamp":"00:06:32.276","source":"Browser","level":"LOG","message":"[Vercel Web Analytics] [view] http://localhost:3000/ {\"dp\":\"/\",\"o\":\"http://localhost:3000/\",\"sdkn\":\"@vercel/analytics/next\",\"sdkv\":\"2.0.1\",\"sv\":\"0.1.3\"} /_vercel/insights/view"}
+{"timestamp":"00:07:40.072","source":"Server","level":"LOG","message":"✓ Compiled in 50ms"}
+{"timestamp":"00:11:33.831","source":"Server","level":"LOG","message":"✓ Compiled in 85ms"}
+{"timestamp":"00:13:33.349","source":"Server","level":"LOG","message":"✓ Compiled in 67ms"}

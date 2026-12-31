@@ -7,23 +7,25 @@ globalThis.__BUILD_MANIFEST = {
     "static/chunks/0cz1d0mv5g_q7.js"
   ],
   "lowPriorityFiles": [
-    "static/rmOHcY4ZMA4D4XJZO3VMP/_buildManifest.js",
-    "static/rmOHcY4ZMA4D4XJZO3VMP/_ssgManifest.js",
-    "static/rmOHcY4ZMA4D4XJZO3VMP/_clientMiddlewareManifest.js"
+    "static/avh25UCcC6aL04BlLKsAY/_buildManifest.js",
+    "static/avh25UCcC6aL04BlLKsAY/_ssgManifest.js",
+    "static/avh25UCcC6aL04BlLKsAY/_clientMiddlewareManifest.js"
   ],
   "rootMainFiles": [
-    "static/chunks/0uyl-6artxdov.js",
+    "static/chunks/3b2e2hlmp0878.js",
+    "static/chunks/40k4_qi_sfb_2.js",
+    "static/chunks/37xfr19gc57jj.js",
     "static/chunks/1w998bag4a2ul.js",
-    "static/chunks/3bvtlwvln_n0g.js",
     "static/chunks/turbopack-2lihmh2pdnr2x.js"
   ],
   "rootMainFilesTree": {},
   "pagesChunkGroupBootstrapParams": {
     "/page": {
       "otherChunks": [
-        "static/chunks/0uyl-6artxdov.js",
-        "static/chunks/1w998bag4a2ul.js",
-        "static/chunks/3bvtlwvln_n0g.js"
+        "static/chunks/3b2e2hlmp0878.js",
+        "static/chunks/40k4_qi_sfb_2.js",
+        "static/chunks/37xfr19gc57jj.js",
+        "static/chunks/1w998bag4a2ul.js"
       ],
       "runtimeModuleIds": [
         94553
@@ -31,9 +33,10 @@ globalThis.__BUILD_MANIFEST = {
     },
     "/_not-found/page": {
       "otherChunks": [
-        "static/chunks/0uyl-6artxdov.js",
-        "static/chunks/1w998bag4a2ul.js",
-        "static/chunks/3bvtlwvln_n0g.js"
+        "static/chunks/3b2e2hlmp0878.js",
+        "static/chunks/40k4_qi_sfb_2.js",
+        "static/chunks/37xfr19gc57jj.js",
+        "static/chunks/1w998bag4a2ul.js"
       ],
       "runtimeModuleIds": [
         94553
@@ -41,9 +44,10 @@ globalThis.__BUILD_MANIFEST = {
     },
     "/_global-error/page": {
       "otherChunks": [
-        "static/chunks/0uyl-6artxdov.js",
-        "static/chunks/1w998bag4a2ul.js",
-        "static/chunks/3bvtlwvln_n0g.js"
+        "static/chunks/3b2e2hlmp0878.js",
+        "static/chunks/40k4_qi_sfb_2.js",
+        "static/chunks/37xfr19gc57jj.js",
+        "static/chunks/1w998bag4a2ul.js"
       ],
       "runtimeModuleIds": [
         94553

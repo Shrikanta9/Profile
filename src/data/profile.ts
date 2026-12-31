@@ -20,7 +20,9 @@ export const PROFILE = {
   location: "Maharashtra, Pune",
   email: "shrikantadsule.sa@gmail.com",
   phone: "+919890841307",
-  photoPath: "/images/avatar-placeholder.svg",
+  photoPath: "/images/photo.png",
+  objective:
+    "To deliver ethical, intuitive, and reliable solutions by protecting client confidentiality, maintaining professional assurance and trust, continuously reskilling, and creating meaningful value for remote and online engagements.",
   summary:
     "Lead Full-Stack Engineer with 11+ years of experience designing, developing, and delivering enterprise-grade web applications. Strong expertise in ReactJS, TypeScript, JavaScript, VueJS, NextJS, NodeJS, NestJS, REST APIs, GraphQL, state management, responsive UI development, and cloud-based deployment workflows. Experienced in leading teams, reviewing code, coordinating with clients, translating business requirements into technical solutions, and debugging issues across frontend, backend, authentication, API, and deployment layers.",
   skillGroups: [
@@ -161,6 +163,24 @@ export const PROFILE = {
     "Client communication and cross-team coordination.",
     "Code review, mentoring, and implementation guidance.",
     "Deployment support and CI/CD collaboration.",
+  ],
+  hobbies: [
+    {
+      title: "Meditation",
+      description: "Practicing mindfulness and maintaining inner balance.",
+    },
+    {
+      title: "Cycling",
+      description: "Exploring roads and trails while staying active.",
+    },
+    {
+      title: "Reading",
+      description: "Learning new ideas through books and articles.",
+    },
+    {
+      title: "Farming",
+      description: "Growing plants and staying connected with nature.",
+    },
   ],
   education: [
     { credential: "Master of Computer Applications", year: "2013" },
